@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt &amp; Reservierung – Farah Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+      <h1>Farah Café</h1>
+    </header>
+
+    <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Speisekarte</a></li>
+      <li><a href="contact.html">Kontakt & Reservierung</a></li>
+    </ul>
+  </nav>
+
+    <main>
+        <section id="reservation">
+            <h2>Reservierung</h2>
+
+            <form action="#" method="post">
+                    <label for="name">Name:</label>
+                    <input id="name" name="name" type="text" placeholder="Ihr Name">
+
+                    <label for="email">E-Mail:</label>
+                    <input id="email" name="email" type="email" placeholder="beispiel@mail.com">
+
+                    <label for="date">Datum:</label>
+                    <input id="date" name="date" type="date">
+
+                    <label for="time">Uhrzeit:</label>
+                    <input id="time" name="time" type="time">
+
+                    <label for="people">Personen:</label>
+                    <input id="people" name="people" type="number" min="1" max="12" value="2">
+
+                    <label for="message">Nachricht:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Ihre Nachricht..."></textarea>
+
+                    <button>Reservieren</button>
+            </form>        
+        </section>
+    
+        <section id="contact">
+            <h2>Kontakt</h2>
+            <p><strong>Adresse:</strong>Wien, Pius-Parsch-Platz 6-1210</p>
+            <p><strong>Telefon:</strong>01234 567890</p>
+            <p><strong>E-Mail:</strong>hallo@farahcoffee.at</p>
+        </section>
+    </main>
+
+    <footer>
+         <p>© 2025 Farah Coffee Store – Alle Rechte vorbehalten.</p>
+    </footer>
+
+</body>
+</html>
